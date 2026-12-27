@@ -1,0 +1,12 @@
+{
+  "name": "ai-app-doctor-demo",
+  "private": true,
+  "type": "module",
+  "description": "A fictional booking app with deliberate security holes, the fixes, and the attacks that prove both.",
+  "scripts": {
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "0.6.4"
+  }
+}
